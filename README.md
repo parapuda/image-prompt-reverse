@@ -30,7 +30,7 @@ $image-prompt-reverse 이 이미지의 생성용 프롬프트를 작성해줘.
 | 설치본의 상류 기준 | `git merge-base ko upstream/main`, agent-home 커밋 메시지 |
 | 갱신 도구 | `tools/sync.py` |
 
-omarchy-setup 의 `bash setup.sh skills` 가 agent-home 의 스킬마다 `~/.agents/skills`·`~/.claude/skills`·`~/.codex/skills`·`~/.pi/agent/skills` 에 링크를 건다. 다른 PC 는 agent-home 만 있으면 된다(이 포크는 없어도 된다).
+hosts-setup 의 `bash setup.sh skills` 가 agent-home 의 스킬마다 `~/.agents/skills`·`~/.claude/skills`·`~/.codex/skills`·`~/.pi/agent/skills` 에 링크를 건다. 다른 PC 는 agent-home 만 있으면 된다(이 포크는 없어도 된다).
 
 ## 상류 업데이트와 내 수정
 
