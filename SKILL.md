@@ -1,6 +1,10 @@
 ---
 name: image-prompt-reverse
-description: Analyze user-provided reference images and reverse-engineer high-fidelity AI image-generation prompts. Use when the user asks to recreate, imitate, reverse-engineer, or extract prompts from photographs, illustrations, 3D renders, products, characters, landscapes, typography, logos, posters, or other visual references. Do not use for requests that only require OCR or an ordinary image description.
+description: "Reverse-engineer AI image-generation prompts from reference images. Use to recreate, imitate, or extract prompts from photos, illustrations, 3D renders, products, characters, logos, or posters. Not for OCR or plain image description."
+license: GPL-3.0
+metadata:
+  author: "LunarXuan (upstream), 오주현 Korean fork"
+  version: "1.1.0"
 ---
 
 <!-- Local modification: 2026-10-09, Korean/English default output. -->
@@ -98,3 +102,8 @@ description: Analyze user-provided reference images and reverse-engineer high-fi
 - 清晰品牌 Logo、水印、乱码或错误文字
 
 不要机械套用固定负面词；必须针对当前图片选择。
+
+## Reference files
+- `references/analysis-framework.md`
+- `references/category-guides.md`
+- `references/illustration-style.md`
