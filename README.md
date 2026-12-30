@@ -12,12 +12,6 @@ Codex에 참고 그림을 첨부하고 호출한다.
 $image-prompt-reverse 이 이미지의 생성용 프롬프트를 작성해줘.
 ```
 
-기본 출력:
-
-- 한국어 생성 프롬프트: 450~700자의 자연어 문단.
-- 영어 생성 프롬프트: 한국어와 같은 내용.
-- Negative Prompt: 이미지에 맞춘 영어 구절 10~15개.
-
 언어·길이·생성 모델을 요청에 지정하면 그 조건을 우선한다. 생성된 프롬프트를 이미지 생성 도구에 넣어 결과를 확인한다. 사진·삽화·3D·제품·캐릭터·포스터 등을 다루며, 삽화는 그린 내용과 선·형태·명암·색·질감의 표현 방식을 구분해 분석한다.
 
 ## 내 PC의 설치 구조
@@ -30,7 +24,7 @@ $image-prompt-reverse 이 이미지의 생성용 프롬프트를 작성해줘.
 | 설치본의 상류 기준 | `git merge-base ko upstream/main`, agent-home 커밋 메시지 |
 | 갱신 도구 | `tools/sync.py` |
 
-hosts-setup 의 `bash setup.sh skills` 가 agent-home 의 스킬마다 `~/.agents/skills`·`~/.claude/skills`·`~/.codex/skills`·`~/.pi/agent/skills` 에 링크를 건다. 다른 PC 는 agent-home 만 있으면 된다(이 포크는 없어도 된다).
+hosts-setup 의 `bash setup.sh skills` 가 agent-home 의 스킬마다 `~/.agents/skills`·`~/.claude/skills` 에 링크를 건다. 다른 PC 는 agent-home 만 있으면 된다(이 포크는 없어도 된다).
 
 ## 상류 업데이트와 내 수정
 
@@ -44,19 +38,10 @@ python3 tools/sync.py update
 python3 tools/sync.py install
 ```
 
-- `check`: 상류를 fetch하고 아직 반영하지 않은 커밋과 로컬 변경을 보여준다.
 - `update`: 작업 트리가 깨끗하면 상류를 병합하고 설치 정본을 갱신한다. 병합은 커밋 전에 멈추므로 `ko`의 diff를 검토한 뒤 직접 커밋한다. 충돌이나 미커밋 변경이 있으면 설치본을 유지한다.
 - `install`: `ko`에서 직접 수정하거나 병합 충돌을 해결한 내용을 설치 정본에 반영한다. Git 이 추적하는 파일만, `tools/` 는 빼고 들어간다(새 파일은 먼저 Git에 등록).
 
 갱신 도구는 커밋·푸시를 실행하지 않는다. `ko` 의 수정과 agent-home 의 설치본 변경을 각각 검토해 저장한다(agent-home 커밋 메시지에 상류 커밋을 적는다).
-
-## 스킬 파일
-
-- `SKILL.md`: 적용 조건과 출력 형식.
-- `references/analysis-framework.md`: 공통 이미지 분석 기준.
-- `references/category-guides.md`: 피사체·매체별 분석 기준.
-- `references/illustration-style.md`: 삽화 화풍 분석 기준.
-- `agents/openai.yaml`: 한국어 표시 이름과 호출 예시.
 
 ## 출처와 라이선스
 
